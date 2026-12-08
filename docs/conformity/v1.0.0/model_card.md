@@ -122,3 +122,17 @@ Training commands:
     uv sync
     uv run train.py
 
+## Audit & Monitoring
+
+Successful predictions are recorded in structured
+audit logs and correlated using a unique request ID.
+
+Inference latency is recorded for each prediction.
+
+Automated drift monitoring is not implemented.
+
+See [Audit Trail](./audit_trail_README.md).
+
+## AI Act Risk Classification
+
+See [Risk Classification](./risk_classification.md).

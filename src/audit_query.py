@@ -48,7 +48,7 @@ def main():
 
     print("\n--- Documentation ---\n")
 
-    print("Model Card      : ./docs/model_card.md")
+    print("Model Card      : ./docs/conformity/v1.0.0/model_card.md")
 
 
 if __name__ == "__main__":

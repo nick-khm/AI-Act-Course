@@ -51,4 +51,28 @@ Dans un environnement de production, les utilisateurs doivent pouvoir exercer le
 
 Le script `src/audit_query.py` permet de retrouver une prédiction à partir de son `request_id`.
 
-Un mécanisme de vérification de l'identité, de traitement des demandes et de suppression des données devra être implémenté avant une utilisation réelle en production.
+Un mécanisme de vérification de l'identité, de traitement des demandes et de suppression des données devra être implémenté avant une utilisation réelle en production
+
+## Log storage and retrieval
+
+Audit logs are stored in `logs/audit.jsonl`.
+
+Docker Compose persists logs using a bind mount.
+
+To retrieve a prediction, run from the project root:
+
+```bash
+uv run src/audit_query.py --request_id REQUEST_ID
+```
+
+## Technical limitations
+
+- Local file storage
+- No automatic log rotation or retention
+- No centralized monitoring
+- No dedicated audit logging of failed predictions
+
+## Related documentation
+
+- [Model Card](./model_card.md)
+- [Risk Classification](./risk_classification.md).
